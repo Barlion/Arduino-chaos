@@ -11,10 +11,9 @@
 
 <br/><br/>
 
-### `IDEAS` → `SLEEP` → `CODE` → `REPEAT`
+### `IDEAS` → `CODE` → `WIRE` → `TEST`
 
-**A chaotic journey through everything Arduino.**
-From blinking LEDs to robots that may or may not develop self-awareness 😎💀
+**A journey through everything Arduino.**
 
 <br/>
 
@@ -28,20 +27,11 @@ From blinking LEDs to robots that may or may not develop self-awareness 😎💀
 
 <img src="assets/logo.png" alt="Arduino Chaos logo" align="right" width="250"/>
 
-```text
-> boot sequence initiated...
-> loading sanity............. [FAILED]
-> loading coffee............. [FAILED]
-> loading ideas.............. [OK]  (way too many)
-> system ready. probably.
-```
-
 **Arduino-Chaos** is a growing collection of Arduino experiments, each one pushing my understanding (and occasionally the limits of my sanity) one circuit at a time.
 
-- 🧠 Learning the fundamentals of **electronics and embedded programming**
-- 🔧 Building cool (and occasionally useless) projects
-- ✅ Sharing code that actually works, so you don't fry your Uno trying to blink an LED
-- 📁 **One folder = one project**, with code, notes, and circuit diagrams
+- Learning the fundamentals of **electronics and embedded programming**
+- Sharing code that actually works, so you don't fry your board
+- **One folder = one project**, with code, video, and circuit diagrams
 
 <br clear="right"/>
 
@@ -54,14 +44,14 @@ Every project in here survives some version of this:
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'primaryColor':'#06121a','primaryTextColor':'#e6fdff','primaryBorderColor':'#00f0ff','lineColor':'#00f0ff','secondaryColor':'#06121a','tertiaryColor':'#06121a','fontFamily':'monospace'}}}%%
 flowchart LR
-    A([💡 IDEA]) --> B[🔌 Wire the breadboard]
-    B --> C[⌨️ Write the code]
+    A([IDEA]) --> B[Wire the breadboard]
+    B --> C[Write the code]
     C --> D{It works?}
-    D -- "yes 😎" --> E[🎬 Film it]
-    D -- "no 💀" --> F[😭 WHY?]
-    F --> G[🔍 Debug + ☕ coffee]
+    D -- "yes" --> E[Film it]
+    D -- "no" --> F[WHY?]
+    F --> G[Debug + coffee]
     G --> C
-    E --> H[📤 Push to repo]
+    E --> H[Push to repo]
     H --> A
 ```
 
@@ -85,26 +75,27 @@ flowchart LR
 
 <img src="assets/h-projects.svg" alt="04 // Project Index" width="100%"/>
 
-### 🟢 Online
+### Online
 
 | # | Project | What it does | Code |
 |:-:|:--------|:-------------|:----:|
-| `01` | **Blinky** | The first taste of chaos: a simple LED blink test | [**View Code →**](https://github.com/Barlion/Arduino-chaos/tree/main/%231-Blinking-LED) |
+| `01` | **Blinky** | Project #1: Basics | [**View Code →**](https://github.com/Barlion/Arduino-chaos/tree/main/%231-Blinking-LED/Blinky/src) |
+| `01` | **Traffic Light** | Application of LEDs | [**View Code →**](https://github.com/Barlion/Arduino-chaos/tree/main/%232-Traffic-Light/traffic_light) |
+| `01` | **PWM Dimmer** | Basically how Pulse-Width-Modulation works | [**View Code →**](https://github.com/Barlion/Arduino-chaos/tree/main/%233-PWM-Dimmer) |
+| `01` | **Reaction Timer** | Some fun of course | [**View Code →**](https://github.com/Barlion/Arduino-chaos/tree/main/%234-Reaction%20Timer) |
 
-### 📡 Incoming transmissions
+### Incoming Projects
 
 | # | Project | What's cooking |
 |:-:|:--------|:---------------|
 | `??` | **Tetris** | Yes, the Tetris. On an 8×8 LED matrix |
-| `??` | **Thirsty Plant Texter** | Your plant, but it has opinions |
+| `??` | **Automated plant irrigation** | Water levels |
 | `??` | **Weather Station** | DHT22 + BMP280 + LDR, with a live LCD readout |
-| `??` | **Jarvis** | A voice assistant running a local Qwen model through Ollama |
 | `??` | **Pi-hole** | Network-wide ad blocking on a Raspberry Pi |
-| `??` | **WireGuard Gateway** | A VPN gateway, because why not |
-| `??` | **The Capstone** | A self-balancing, cloud-connected robot. The final boss 🤖 |
+
 
 > [!NOTE]
-> Folders go live as each build is finished, filmed, and (mostly) debugged.
+> Folders go live as each build is finished, filmed and debugged.
 
 <img src="assets/divider.svg" alt="" width="100%"/>
 
@@ -116,8 +107,7 @@ Each project folder ships with everything you need to recreate the chaos:
 #N-Project-Name/
 ├── project.ino        ← the sketch
 ├── circuit/           ← circuit diagram / breadboard layout
-├── COMPONENTS.md      ← what you need to buy (or steal from old toys)
-└── demo.mp4           ← short demo clip (TikTok-bound 👀)
+└── demo.mp4           ← short demo clip TikTok
 ```
 
 <img src="assets/divider.svg" alt="" width="100%"/>
@@ -125,14 +115,14 @@ Each project folder ships with everything you need to recreate the chaos:
 <img src="assets/h-quickstart.svg" alt="06 // Quick start" width="100%"/>
 
 ```bash
-# 1. grab the chaos
+# 1. Clone the repo:
 git clone https://github.com/Barlion/Arduino-chaos.git
 cd Arduino-chaos
 
 # 2. open any project's .ino in the Arduino IDE (or VS Code + Arduino extension)
 # 3. pick your board + port
 # 4. upload
-# 5. pray 🙏
+# 5. pray
 ```
 
 **Toolbox:** `Arduino IDE` / `VS Code + Arduino extension` · `Git` for version control · `CapCut` for editing the project videos · `GitHub` for code hosting & chaos containment
@@ -143,11 +133,10 @@ cd Arduino-chaos
 
 > [!WARNING]
 > **Read before you wire anything.**
-> 1. **Check polarity.** There's a reason the logo has a `−` and a `+` in it.
+> 1. **Check polarity.** There's a reason for `−` and `+`.
 > 2. **Resistor before LED.** Always. Don't ask how I know.
-> 3. **Never trust a jumper wire at 2 AM.**
-> 4. **Unplug before rewiring.** Your Uno has feelings (and a very limited supply of pins).
-> 5. **Commit before you "just quickly fix it."**
+> 3. **Unplug before rewiring.** Don't fry your board
+
 
 <img src="assets/divider.svg" alt="" width="100%"/>
 
@@ -165,10 +154,10 @@ cd Arduino-chaos
 
 <br/>
 
-## ⚡ License
+## License
 
-This chaos is open-source under the **MIT License**.
-Use it, remix it, break it, fix it. Just don't blame me if your smoke sensor starts smoking 😭🔥
+This repository is open-source under the **MIT License**.
+Use it, remix it, break it, fix it...
 
 <br/>
 
