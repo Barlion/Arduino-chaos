@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 190" width="1280" height="190" role="img" aria-label="while(true) chaos++">
+<defs>
+
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+  <feGaussianBlur stdDeviation="7" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="softglow" x="-60%" y="-60%" width="220%" height="220%">
+  <feGaussianBlur stdDeviation="16"/>
+</filter>
+<filter id="tinyglow" x="-60%" y="-60%" width="220%" height="220%">
+  <feGaussianBlur stdDeviation="2.5" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+
+<radialGradient id="g" cx="50%" cy="50%" r="60%"><stop offset="0" stop-color="#003b47" stop-opacity=".8"/><stop offset="1" stop-color="#04060b" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1280" height="190" rx="28" fill="#04060b"/>
+<rect width="1280" height="190" rx="28" fill="url(#g)"/>
+<rect x="2" y="2" width="1276" height="186" rx="27" fill="none" stroke="#00f0ff" stroke-width="3" filter="url(#glow)"/>
+<circle cx="1176" cy="59" r="3.4" fill="#00f0ff" opacity="0.4"/>
+<circle cx="1205" cy="87" r="2.6" fill="#00f0ff" opacity="0.25"/>
+<circle cx="1202" cy="143" r="2.6" fill="#00f0ff" opacity="0.7"/>
+<circle cx="1041" cy="72" r="2.6" fill="#00f0ff" opacity="0.25"/>
+<circle cx="1105" cy="140" r="1.6" fill="#00f0ff" opacity="0.25"/>
+<circle cx="261" cy="157" r="2.6" fill="#00f0ff" opacity="0.7"/>
+<circle cx="123" cy="143" r="2.6" fill="#00f0ff" opacity="0.7"/>
+<circle cx="275" cy="54" r="2" fill="#00f0ff" opacity="0.4"/>
+<circle cx="120" cy="52" r="2" fill="#00f0ff" opacity="0.4"/>
+<circle cx="152" cy="123" r="2.6" fill="#00f0ff" opacity="0.55"/>
+<circle cx="29" cy="153" r="1.2" fill="#00f0ff" opacity="0.7"/>
+<circle cx="1209" cy="121" r="1.6" fill="#00f0ff" opacity="0.4"/>
+<circle cx="1210" cy="134" r="1.6" fill="#00f0ff" opacity="0.25"/>
+<circle cx="160" cy="47" r="3.4" fill="#00f0ff" opacity="0.25"/>
+<circle cx="214" cy="84" r="1" fill="#00f0ff" opacity="0.4"/>
+<circle cx="1104" cy="31" r="1.2" fill="#00f0ff" opacity="0.4"/>
+<circle cx="1049" cy="136" r="3.4" fill="#00f0ff" opacity="0.7"/>
+<circle cx="1009" cy="117" r="1" fill="#00f0ff" opacity="0.25"/>
+<circle cx="1249" cy="84" r="2.6" fill="#00f0ff" opacity="0.7"/>
+<circle cx="253" cy="76" r="2.6" fill="#00f0ff" opacity="0.25"/>
+<circle cx="111" cy="75" r="2" fill="#00f0ff" opacity="0.55"/>
+<text x="640" y="82" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="40" font-weight="700" fill="#fff" filter="url(#tinyglow)">while (true) { chaos++; }<tspan fill="#00f0ff">
+  <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.5;.5;1" dur="1s" repeatCount="indefinite" calcMode="discrete"/>_</tspan></text>
+<text x="640" y="128" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="17" fill="#00f0ff" opacity=".8" letter-spacing="4">IDEAS · SLEEP · CODE · REPEAT</text>
+<text x="640" y="158" text-anchor="middle" font-family="'Segoe Print','Bradley Hand','Comic Sans MS','Chalkboard SE',cursive" font-size="17" fill="#fff" opacity=".6">// TODO: fix later</text>
+</svg>
